@@ -1,0 +1,38 @@
+* {
+
+font-family: Arial, sans-serif;
+}
+
+#board{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px;
+  width: 300px;
+  margin: 20px auto;
+  font-size:60px;
+}
+
+h1{
+  text-align: center;
+  font-size:50px;
+}
+
+
+
+.x {
+  color: red;
+  text-align: center;
+  line-height: 100px;
+  border: 1px solid lightblue; 
+
+}
+.o {
+  color: blue;
+  text-align: center;
+  line-height: 100px;
+  border: 1px solid lightblue
+}
+
+div{
+  border: 1px solid lightblue;
+}
